@@ -16,7 +16,7 @@ public class mastermind {
 		String[] vakken = new String[4];
 
 //		Verborgenvakken:
-		 String[] verborgenVakken = {kleuren[0], kleuren[1], kleuren[4], kleuren[5]};
+		String[] verborgenVakken = {kleuren[0], kleuren[1], kleuren[4], kleuren[5]};
 
 		boolean hasWon = false;
 
