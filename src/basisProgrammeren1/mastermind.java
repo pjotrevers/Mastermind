@@ -1,15 +1,16 @@
 package basisProgrammeren1;
 
 import java.util.Scanner;
+import java.util.Random;
 
 public class mastermind {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-		Helper instructies = new Helper();
+		Helper inst = new Helper();
+		Randomizer rand = new Randomizer();
 //		Pionnen:
 		String[] kleuren = { "blauw", "groen", "geel", "rood", "paars", "oranje" };
-		;
 
 //		Pinnen:
 		String[] pinnen = { "zwart", "wit", "leeg" };
@@ -23,7 +24,7 @@ public class mastermind {
 		boolean hasWon = false;
 		
 		for (int l = 0; l < 10; l++) {
-			instructies.toonRondeInstructies( l);
+			inst.toonRondeInstructies( l);
 
 //			input for-loop
 			for (int i = 0; i < 4; ) {
