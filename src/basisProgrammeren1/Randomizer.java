@@ -2,7 +2,7 @@ package basisProgrammeren1;
 
 import java.util.Random;
 
-public class Radomizer {
+public class Randomizer {
 
     public String[] genereerGeheimeCode(String[] kleuren) {
         Random rand = new Random();
